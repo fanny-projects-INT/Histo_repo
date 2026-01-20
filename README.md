@@ -35,13 +35,14 @@ Replace `path/to/iblapps` with the actual path to your IBL apps installation.
 ### Running the Notebook
 
 1. Open `histology.ipynb` in Jupyter Notebook or JupyterLab.
-2. Update the file paths in the code cell to point to your data:
-   - `brainreg_track`: Path to your `track_0.npy` file from Brainreg segmentation.
-   - `alf`: Output directory for ALF files.
+2. Update the configuration variables in the code cell:
+   - `DATA_ROOT`: Path to your data directory (e.g., `r"D:\Data_Mice"`)
+   - `MOUSE_ID`: The mouse identifier (e.g., `"VF060_2025_08_08"`)
 3. Run the cells sequentially.
 
 The notebook performs the following:
 - Loads the Allen Atlas at 25μm resolution.
+- Automatically constructs paths based on `DATA_ROOT` and `MOUSE_ID`.
 - Loads trajectory data from Brainreg (in CCF apdvml coordinates).
 - Converts coordinates to IBL format (mlapdv in microns).
 - Saves the converted coordinates as `xyz_picks.json` in ALF format.
