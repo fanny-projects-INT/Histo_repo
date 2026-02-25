@@ -135,3 +135,45 @@ dmypy.json
 # OS
 .DS_Store
 Thumbs.db
+
+###################################
+# Neuroscience / Data
+###################################
+
+Data_Mice/
+data/
+raw_data/
+processed_data/
+
+*.tif
+*.tiff
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.bin
+*.dat
+
+###################################
+# Conda / Local config
+###################################
+
+.conda/
+.condarc
+
+###################################
+# Logs / Temp
+###################################
+
+logs/
+*.log
+napari.log
+
+###################################
+# Outputs
+###################################
+
+outputs/
+results/
+tmp/
+temp/

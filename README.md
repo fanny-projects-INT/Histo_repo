@@ -27,8 +27,8 @@ Adjust your conda environment as needed.
 #### Launch IBL GUI
 To launch the IBL electrophysiology atlas GUI:
 ```
-conda activate spikeinterface_env
-python path/to/iblapps/atlaselectrophysiology/ephys_atlas_gui.py -o True
+conda activate ibl_gui
+launch
 ```
 Replace `path/to/iblapps` with the actual path to your IBL apps installation.
 
