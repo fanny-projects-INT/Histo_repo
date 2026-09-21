@@ -19,7 +19,7 @@ Note: You may need to install additional packages like `ibllib` if `iblatlas` is
 #### Launch Brainglobe Environment
 To work with Brainglobe:
 ```
-conda activate brainglobe
+conda activate brainglobe_env
 napari
 ```
 Adjust your conda environment as needed.
@@ -27,8 +27,8 @@ Adjust your conda environment as needed.
 #### Launch IBL GUI
 To launch the IBL electrophysiology atlas GUI:
 ```
-conda activate ibl_gui
-launch
+conda activate ibl_env
+python -m atlaselectrophysiology.ephys_atlas_gui -o True
 ```
 Replace `path/to/iblapps` with the actual path to your IBL apps installation.
 
